@@ -70,7 +70,7 @@ jobs:
       pull-requests: read
       id-token: write
     concurrency:
-      group: dependabot-auto-merge-${{ github.event.workflow_run.head_branch }}
+      group: dependabot-auto-merge-${{ github.event.workflow_run.head_sha }}
       cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 5
